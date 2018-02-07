@@ -1,0 +1,51 @@
+PLEASE UPDATE THE CHECKBOXES AS WE COMPLETE: not-complete: [] complete: [✔️]
+
+
+## Problem Formulation
+
+The problem formulation should include the following components:
+
+[] a. State Representation 
+
+[] b. Initial State
+
+[] c. Actions
+
+[] d. Transition Model
+
+[] e. Goal Test
+
+
+## GUI Design and Implementation
+
+The GUI design and implementation should include, at the minimum, the following components defined in (a), (b) and (c):
+
+[] a. Input
+
+[] i. Game: start, stop, pause, reset
+
+[] ii. Move input per player: drag and drop or text box b. Output
+
+[] i. Display game score
+
+[] ii. Display moves taken per player
+
+[] iii. Display time taken per player, per move (with complete history)
+
+[] iv. Display next move as determined by the search strategy (with complete history)
+
+[] v. Update board layout after each player’s move
+
+[] c. Configuration
+
+[] i. Initial board layout: standard, german daisy and belgian daisy starting positions
+
+[] ii. Player color selection
+
+[] iii. Game mode: human vs. computer
+
+[] iv. Set per player, per game move limit
+
+[] v. Set per player, per move time limit
+
+[] d. Additional features (as determined by each team)

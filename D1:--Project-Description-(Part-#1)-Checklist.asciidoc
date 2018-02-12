@@ -38,7 +38,7 @@ The GUI design and implementation should include, at the minimum, the following 
 
 [] Configuration
 
-[] Initial board layout: standard, german daisy and belgian daisy starting positions
+[✔️] Initial board layout: standard, german daisy and belgian daisy starting positions
 
 [✔️] Player color selection
 

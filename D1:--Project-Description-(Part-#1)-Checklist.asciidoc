@@ -22,7 +22,7 @@ The GUI design and implementation should include, at the minimum, the following 
 
 [] Input
 
-[] Game: start, stop, pause, reset
+[✔️] Game: start, stop, pause, reset
 
 [] Move input per player: drag and drop or text box b. Output
 

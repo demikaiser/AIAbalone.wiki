@@ -14,6 +14,13 @@ Only integer values are allowed to return because of the efficiency of the sorti
 Technically there is no range limit, but too big number slows the system down. The realistic
 range would be 0 to 10000, and you can't use any deduction or negative values.
 
+If you want to make some multiple evaluation functions, you have to add all score up
+at the end. There are ways to do it, but one example should be:
+
+TotalEvaluationFunction = EvaluationFunction1 + EvaluationFunction2 + EvaluationFunction3
+
+So the final score would be evaluated from the individual functions.
+
 ## Place to Put Your Code (VERY IMPORTANT)
 
 TBD

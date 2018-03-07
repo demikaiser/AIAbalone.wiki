@@ -23,8 +23,10 @@ So the final score would be evaluated from the individual functions.
 
 ## Place to Put Your Code (VERY IMPORTANT)
 
-TBD
+YOU SHOULD ONLY EDIT ONE FILE to work on your own evaluation function(s). If Jake is working on his,
+there is a file ai_evaluation_function_Jake.py. All team members have their own file, named
+ai_evaluation_function_YOURNAMEHERE.py. Make a new branch and start working. This rule is for preventing 
+some future conflict and managing the project properly. You can make a pull request if you want your code
+in the main branch but it's not really necessary until we have a discussion what evaluation functions
+we are going to use for the entire project.
 
-## How to Test Your Own Evaluation Functions
-
-TBD

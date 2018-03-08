@@ -7,9 +7,12 @@ then we will discuss about each of them to choose the best evaluation function f
 
 The evaluation function MUST have a very strict format, the signature of the pseudocode:
 
-int EvaluationFunction(BoardConfiguration board)
+int EvaluationFunction(Player player, BoardConfiguration board)
 
-It has to take a board configuration as input, and return the evaluated integer value.
+NOTE: Please use the player info for making more sophisticated evaluation function.
+It is purely optional, if you decide not to use player info, it's totally fine too.
+
+It has to take player info and a board configuration as input, and return the evaluated integer value.
 Only integer values are allowed to return because of the efficiency of the sorting later.
 Technically there is no range limit, but too big number slows the system down. The realistic
 range would be 0 to 10000, and you can't use any deduction or negative values.
